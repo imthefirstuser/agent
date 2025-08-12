@@ -1,0 +1,7 @@
+langchain==0.0.346
+langchain-community==0.0.14
+langchain-core==0.1.16
+requests==2.31.0
+python-dotenv==1.0.0
+faiss-cpu==1.7.4
+openai==0.28.1

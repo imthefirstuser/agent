@@ -1,0 +1,1 @@
+#把crawk.py和kimi.py先启动再启动ask_question.py
